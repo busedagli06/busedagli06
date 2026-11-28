@@ -1,16 +1,27 @@
-## Hi there 👋
+# Merhaba, ben Buse 👋
 
-<!--
-**busedagli06/busedagli06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web geliştirme alanında çalışmalar yapan bir geliştirici adayıyım.
 
-Here are some ideas to get you started:
+Frontend ve backend teknolojileriyle uygulamalı projeler geliştiriyorum. C# ve ASP.NET Core ile web uygulamaları üzerinde çalışırken HTML, CSS, JavaScript ve Bootstrap kullanarak arayüz geliştirme deneyimi de edindim.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Teknolojiler
+
+**Backend**
+- C#
+- ASP.NET Core MVC
+- Entity Framework Core
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+
+**Veritabanı**
+- Microsoft SQL Server
+- SQLite
+
+**Tasarım ve Geliştirme Araçları**
+- Figma
+- Visual Studio
+- Git & GitHub
